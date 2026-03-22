@@ -1,58 +1,49 @@
-### Hi there 👋 I'm Lucas Ezequiel Silva
 
 <div align="center">
-  <img src="https://media.giphy.com/media/gjrYDwbjnK8x36xZIO/giphy.gif" width="150" alt="Welcome GIF"/>
+
+# Lucas Silva
+
+**UI Designer & MVP Developer**
+
+Diseño y desarrollo MVPs con IA para founders que quieren lanzar rapido.
+
+Figma / Next.js / Tailwind / Supabase / Cursor / Lovable
+
+[![Web](https://img.shields.io/badge/lucasui.com-0C0C0E?style=flat-square&logo=vercel&logoColor=white)](https://lucasui.com)
+[![Instagram](https://img.shields.io/badge/@lucas__uidev-0C0C0E?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/lucas_uidev)
+[![TikTok](https://img.shields.io/badge/@lucas__uidev-0C0C0E?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@lucas_uidev)
+[![YouTube](https://img.shields.io/badge/@lucas__uidev-0C0C0E?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@lucas_uidev)
+[![X](https://img.shields.io/badge/@lucas__uidev-0C0C0E?style=flat-square&logo=x&logoColor=white)](https://x.com/lucas_uidev)
+[![LinkedIn](https://img.shields.io/badge/lucasezequielsilva-0C0C0E?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/lucasezequielsilva)
+
 </div>
 
 ---
 
-💡 **Product Designer & Full Stack Developer**  
-🚀 Turning ideas into scalable digital products  
-🌍 Based in Buenos Aires – living like a nomad, working like a founder  
+### Que hago
+
+- Diseño interfaces y desarrollo productos digitales para founders y startups
+- Llevo ideas de 0 a MVP funcional en semanas usando IA como acelerador
+- Creo contenido sobre UI/UX, vibe coding y producto en redes
+
+### Stack
+
+```
+Design        Figma, UI/UX, Design Systems
+Frontend      Next.js 15, React 19, Tailwind CSS, shadcn/ui, Framer Motion
+Backend       Supabase, Neon, Vercel
+AI Tools      Cursor, Lovable, Claude, v0
+```
+
+### Proyectos
+
+| Proyecto | Descripcion |
+|----------|------------|
+| [lucasui.com](https://lucasui.com) | Mi web personal y hub de servicios |
+| VibeCodeCamp | Comunidad para founders que quieren crear su SaaS MVP con IA (proximamente) |
 
 ---
 
-### 🧠 About Me
-
-- 🔭 Currently focused on UX Writing, Product Thinking & MVP development  
-- 🧩 Passionate about the intersection of design, business, and technology  
-- 🛠️ Building web & mobile projects with React, Node.js & MongoDB  
-- 🎯 Goal: Launch my startup and take it global  
-- 📍 Working remotely, collaborating globally  
-
----
-
-### 🧰 Tech Stack
-
-**Frontend:**  
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)  
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)  
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)  
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-
-**Backend & Tools:**  
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)  
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)  
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)  
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)  
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)  
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)  
-![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white)  
-![Postman](https://img.shields.io/badge/postman-%23E34F26.svg?style=for-the-badge&logo=postman&logoColor=white)  
-![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white)  
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
----
-
-### 🤝 Let's Connect
-
-- 💬 DM me for collaboration, consulting or just to talk about design and tech
-- 📫 Reach me at: luxassilva@gmail.com  
-- 🌐 Funnels & webs: 0800web.com.ar MVP Development: 0800labs.com
-
----
-
-⚡ *Fun Fact:* I build fast, think lean, and break things (intentionally) to make them better.
-
+<div align="center">
+<sub>Building fast, shipping faster.</sub>
+</div>
