@@ -1,11 +1,10 @@
-
 <div align="center">
 
 # Lucas Silva
 
 **UI Designer & MVP Developer**
 
-Diseño y desarrollo MVPs con IA para founders que quieren lanzar rapido.
+Progetto e sviluppo MVP con l'IA per founder che vogliono lanciare in fretta.
 
 Figma / Next.js / Tailwind / Supabase / Cursor / Lovable
 
@@ -20,27 +19,27 @@ Figma / Next.js / Tailwind / Supabase / Cursor / Lovable
 
 ---
 
-### Que hago
+### Cosa faccio
 
-- Diseño interfaces y desarrollo productos digitales para founders y startups
-- Llevo ideas de 0 a MVP funcional en semanas usando IA como acelerador
-- Creo contenido sobre UI/UX, vibe coding y producto en redes
+- Progetto interfacce e sviluppo prodotti digitali per founder e startup
+- Porto idee da 0 a MVP funzionante in poche settimane usando l'IA come acceleratore
+- Creo contenuti su UI/UX, vibe coding e prodotto sui social
 
 ### Stack
 
 ```
-Design        Figma, UI/UX, Design Systems
+Design        Figma, UI/UX, Design System
 Frontend      Next.js 15, React 19, Tailwind CSS, shadcn/ui, Framer Motion
 Backend       Supabase, Neon, Vercel
 AI Tools      Cursor, Lovable, Claude, v0
 ```
 
-### Proyectos
+### Progetti
 
-| Proyecto | Descripcion |
-|----------|------------|
-| [lucasui.com](https://lucasui.com) | Mi web personal y hub de servicios |
-| VibeCodeCamp | Comunidad para founders que quieren crear su SaaS MVP con IA (proximamente) |
+| Progetto | Descrizione |
+|----------|-------------|
+| [lucasui.com](https://lucasui.com) | Il mio sito personale e hub di servizi |
+| VibeCodeCamp | Community per founder che vogliono creare il proprio MVP SaaS con l'IA (prossimamente) |
 
 ---
 
