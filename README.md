@@ -21,7 +21,7 @@ Figma / Next.js / Tailwind / Supabase / Cursor / Lovable
 
 - I design interfaces and build digital products for founders and startups
 - I take ideas from 0 to a working MVP in weeks, using AI as an accelerator
-- I create content about UI/UX, vibe coding and product on social media
+- I create content about business, software, and product on social media
 
 ### Stack
 
