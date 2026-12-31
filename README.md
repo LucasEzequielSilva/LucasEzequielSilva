@@ -2,7 +2,7 @@
 
 # Lucas Silva
 
-**UI Designer & MVP Developer**
+**Software Engineer**
 
 I design and build AI-powered MVPs for founders who want to launch fast.
 
